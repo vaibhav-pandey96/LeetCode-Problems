@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0918-maximum-sum-circular-subarray](https://github.com/vaibhav-pandey96/LeetCode-Problems/tree/master/0918-maximum-sum-circular-subarray) |
 | [0977-squares-of-a-sorted-array](https://github.com/vaibhav-pandey96/LeetCode-Problems/tree/master/0977-squares-of-a-sorted-array) |
 | [1089-duplicate-zeros](https://github.com/vaibhav-pandey96/LeetCode-Problems/tree/master/1089-duplicate-zeros) |
+| [1929-concatenation-of-array](https://github.com/vaibhav-pandey96/LeetCode-Problems/tree/master/1929-concatenation-of-array) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/vaibhav-pandey96/LeetCode-Problems/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3731-find-missing-elements](https://github.com/vaibhav-pandey96/LeetCode-Problems/tree/master/3731-find-missing-elements) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/vaibhav-pandey96/LeetCode-Problems/tree/master/3876-construct-uniform-parity-array-ii) |
@@ -166,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/vaibhav-pandey96/LeetCode-Problems/tree/master/0412-fizz-buzz) |
+| [1929-concatenation-of-array](https://github.com/vaibhav-pandey96/LeetCode-Problems/tree/master/1929-concatenation-of-array) |
 ## Recursion
 |  |
 | ------- |
